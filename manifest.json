@@ -1,0 +1,27 @@
+{
+  "name": "ニッテイチョウセイ｜○△×で会議の日を決める",
+  "short_name": "ニッテイチョウセイ",
+  "description": "候補の日時を作ってリンクを送ると、相手はスマホで○△×をつけて返信。返ってきた文を貼るだけで表になり、いちばん集まれる日と、欠かせない人が来られる日がすぐわかります。タブレットを回して、その場で入れてもらうこともできます。登録もサーバーも使",
+  "id": "/nittei-chousei/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#059669",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
